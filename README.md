@@ -17,7 +17,7 @@ Bachelors in Fine Arts, focus in Drawing and Painting (don't go to art school)
 <!-- blog start -->
 ## Latest blog posts
 
-- [Opencode Mentor](https://davejpeters.net/work/opencode-mentor/)
+- [OPENCODE MENTOR](https://davejpeters.net/work/opencode-mentor/)
 - [Debt](https://davejpeters.net/blog/debt/)
 - [Improving Renovate for Self-Hosted Gitea: Automatic Dependency Updates Across All Repositories](https://davejpeters.net/blog/automatic-repository-updates-for-gitea-using-renovate/)
 - [Opencode Sessions](https://davejpeters.net/blog/opencode-sessions/)
@@ -26,6 +26,6 @@ Bachelors in Fine Arts, focus in Drawing and Painting (don't go to art school)
 
 ---
 
-<sub>Last updated on <!-- last_updated start -->2026-12-07<!-- last_updated end -->.</sub>
+<sub>Last updated on <!-- last_updated start -->2026-12-08<!-- last_updated end -->.</sub>
 
 <!-- <a href="https://doteki.org"><img src="https://img.shields.io/badge/powered_by-d%C5%8Dteki-0?style=flat-square&labelColor=202b2d&color=5E936C" align="right" alt="Powered by dōteki"></a> -->
