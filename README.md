@@ -17,8 +17,8 @@ Bachelors in Fine Arts, focus in Drawing and Painting (don't go to art school)
 <!-- blog start -->
 ## Latest blog posts
 
+- [MEILISEARCH-RAG](https://davejpeters.net/work/meilisearch-rag/)
 - [OPENCODE MENTOR](https://davejpeters.net/work/opencode-mentor/)
-- [I BUILT A RAG SYSTEM FOR MY BOOKSHELF](https://davejpeters.net/blog/knowledge-base-search-engine/)
 - [DEBT](https://davejpeters.net/blog/debt/)
 - [RENOVATE FOR SELF-HOSTED GITEA](https://davejpeters.net/blog/automatic-repository-updates-for-gitea-using-renovate/)
 - [OPENCODE SESSIONS](https://davejpeters.net/blog/opencode-sessions/)
@@ -26,6 +26,6 @@ Bachelors in Fine Arts, focus in Drawing and Painting (don't go to art school)
 
 ---
 
-<sub>Last updated on <!-- last_updated start -->2026-12-21<!-- last_updated end -->.</sub>
+<sub>Last updated on <!-- last_updated start -->2026-12-22<!-- last_updated end -->.</sub>
 
 <!-- <a href="https://doteki.org"><img src="https://img.shields.io/badge/powered_by-d%C5%8Dteki-0?style=flat-square&labelColor=202b2d&color=5E936C" align="right" alt="Powered by dōteki"></a> -->
